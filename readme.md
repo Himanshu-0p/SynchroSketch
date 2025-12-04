@@ -10,16 +10,6 @@
   ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
   ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
   ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
-
-  <h3>Real-time Collaborative Whiteboarding</h3>
-
-  <p align="center">
-    <a href="https://sketchflow.vercel.app/">Live Demo</a>
-    ·
-    <a href="https://github.com/zakaria-tl/sketchflow/issues">Report Bug</a>
-    ·
-    <a href="https://github.com/zakaria-tl/sketchflow/issues">Request Feature</a>
-  </p>
 </div>
 
 ---
